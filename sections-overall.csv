@@ -1,0 +1,16 @@
+section_type,sections,share_of_sections_pct,documents_with_section,share_of_documents_pct
+platform-software,3188,22.96,859,72.67
+system-design,2915,20.99,750,63.45
+overview,1102,7.93,768,64.97
+network-infrastructure,1053,7.58,416,35.19
+architecture,982,7.07,676,57.19
+implementation,837,6.03,299,25.3
+data,721,5.19,288,24.37
+hardware-equipment,666,4.8,340,28.76
+requirements,560,4.03,400,33.84
+security,547,3.94,278,23.52
+use-cases,404,2.91,273,23.1
+operations-maintenance,362,2.61,231,19.54
+integration-interfaces,344,2.48,228,19.29
+budget-benefits,132,0.95,100,8.46
+standards-compliance,75,0.54,54,4.57
